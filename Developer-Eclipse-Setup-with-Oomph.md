@@ -21,7 +21,6 @@ mv ~/.p2 ~/.p2.bak
 4. Click the Hamburger button at the top right corner and switch to "Advanced Mode".
 
 5. Oomph now wants you to select the base Eclipse distribution for your development. Please use "Eclipse Platform". As product version we recommend to use "Latest Release (...)". Since 2020-09, Eclipse requires Java 11+ to run.\
-**IMPORTANT**: Xtext, used by the Lingua Franca code generator, does not yet support Java 15 or higher. Please use Java 11 through 14.\
 **IMPORTANT**: Do not select a product other than "Eclipse Platform" (or install the gradle buildship manually) as this may cause build problems when gradle dependencies enter the classpath in Eclipse.\
 Then press Next to continue with the project section.\
 [[img/oomph/product_selection.png | width=550px]]
