@@ -1,6 +1,6 @@
 ## Prerequisites
 
-- Java 17 or up ([download from Oracle](https://www.oracle.com/java/technologies/downloads/#java17))
+- Java 17 ([download from Oracle](https://www.oracle.com/java/technologies/downloads/#java17))
 - Each target language may have additional requirements. The [LF web page](https://www.lf-lang.org/download) will provide the best guide.
 
 ## Oomph Setup
@@ -46,13 +46,13 @@ The setup may also fail to clone the repository via SHH if Eclipse cannot find t
 
 11. In the new Eclipse, it may automatically start building the project, or it may pop up an "Eclipse Updater" dialog. If neither happens, you can click the button with the yellow and blue cycling arrows in the status bar at the bottom. Oomph will perform various operations to configure the Eclipse environment, including the initial code generation for the LF language. This may take some time. Wait until the setup is finished.
 
-12. If you get compile errors, make sure Eclipse is using Java 17. If you skipped the first step above (removing your `~/.p2` directory), then you may have legacy configuration information that causes Eclipse to mysteriously use an earlier version of Java. Lingua Franca requires Java 17 or higher, and will get compiler errors if it uses an earlier version. To fix this, go to the menu `Project->Properties` and select `Java Build Path`. Remove the entry for `JRE System Library [JRE for JavaSE-8]` (or similar). Choose `Add Library` on the right, and choose `JRE System Library`. You should now be able to choose `Workspace default JRE (JRE for JavaSE-17)`.  A resulting rebuild should then compile correctly.
+12. If you get compile errors, make sure Eclipse is using Java 17. If you skipped the first step above (removing your `~/.p2` directory), then you may have legacy configuration information that causes Eclipse to mysteriously use an earlier version of Java. Lingua Franca requires Java 17, and will get compiler errors if it uses an earlier version. To fix this, go to the menu `Project->Properties` and select `Java Build Path`. Remove the entry for `JRE System Library [JRE for JavaSE-8]` (or similar). Choose `Add Library` on the right, and choose `JRE System Library`. You should now be able to choose `Workspace default JRE (JRE for JavaSE-17)`.  A resulting rebuild should then compile correctly.
 
 13. When the setup dialog is closed, your LF development IDE is ready. Probably, Eclipse is still compiling some code but when this is finished as well, all error markers on the project should have disappeared. Now, you can start a runtime Eclipse to test the actual Lingua Franca end-user IDE. In the toolbar, click on the small arrow next to the green Start button. There may already be an entry named "Launch Runtime Eclipse", but probably not. To create it, click on "Run Configurations...". Expand the "Eclipse Application" entry, select "Launch Runtime Eclipse", as follows:
 
 [[img/oomph/run_configurations.png | width=550px]]
 
-Make sure that the Execution Environment shows a version of Java that is at least Java 17. The click on "Run" at the bottom.
+Make sure that the Execution Environment shows version 17 of Java. The click on "Run" at the bottom.
 
 14. A new Eclipse starts where you can write LF programs and also get a diagram representation (but you fist need to open the diagram view by clicking on Window -> Show View -> Other and selecting Diagram in the "KIELER Lightweight Diagrams" folder). You  can close the welcome window in the new Eclipse and proceed to creating a new project, as below.
 
