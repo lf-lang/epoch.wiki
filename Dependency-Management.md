@@ -12,7 +12,7 @@ Given the presence of the target platform, adding dependencies can have variable
 
 1. Open the [MANIFEST.MF](https://github.com/lf-lang/epoch/blob/main/org.lflang/META-INF/MANIFEST.MF) file.
 2. Click _Add..._ and find and select the new dependency. \
-In most cases plugins have the same name as their root package (e.g. `com.google.gson` for `com.google.gson.JsonObject`).
+In most cases plugins have the same name as their provided packages (e.g. `com.google.gson` for `com.google.gson.JsonObject`).
 3. Only if your plugin is not available, you need to adjust the target platform before you can add your dependency.
 
 ![image](https://github.com/lf-lang/epoch/assets/25612037/968ea7e4-6c54-4d35-bf63-ce00951ddb42)
