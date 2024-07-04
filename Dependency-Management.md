@@ -76,9 +76,7 @@ The most common plugins are available at the Eclipse update side or the [Orbit d
 14. Run `maven package` again.
 - This should not fail.
 15. Adjust top-level README
-
-This involves the [epoch-external-dependencies](https://github.com/lf-lang/epoch-external-dependencies) repository.
-
+16. Push and commit changes.
 
 ## Common Pitfalls
 
