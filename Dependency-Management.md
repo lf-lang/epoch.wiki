@@ -46,11 +46,37 @@ The most common plugins are available at the Eclipse update side or the [Orbit d
 NOT YET DOCUMENTED (coming soon)
 
 1. Clone the [epoch-external-dependencies](https://github.com/lf-lang/epoch-external-dependencies) repository.
-2. Import the repository into your developer Eclipse.
-3. If you do not want to add a new dependency but update the version of an existing dependency, jump to step X.
-4. Copy an existing dependency folder (e.g. org.lflang.epoch.mirror.kotlin)
-5. Replace the license file (e.g. kotlin.license.txt) with the one of the new dependency.
-
+2. If you do not want to add a new dependency but update the version of an existing dependency, jump to step 6.
+3. Copy an existing dependency folder (e.g. org.lflang.epoch.mirror.kotlin)
+4. Replace the license file (e.g. kotlin.license.txt) with the one of the new dependency.
+5. Delete all jars in lib folder.
+6. Update the pom.xml
+- Set the correct `artifactId` in the pom.xml.
+- Set the dependencies in the pom.xml to the dependency according to maven central.
+- Set `version` based on maven central version.
+- Set `includeGroupIds` based on the group id from maven central.
+7. Update the reposiroty top-level pom.xml
+- Add the `artifactId` for the new dependency as a module to the already existing ones.
+8. Update META-INF/MANIFEST.MF
+- Adjust `Bundle-Name`, `Symbolic-Name`, `Bundle-Version`, and `Automatic-Module-Name`.
+- Delete `Bundle-Classpath` and `Export-Package`.
+9. Run `maven package`in root.
+- This will fail but enables further steps.
+- The maven command will download the maven jar into the lib folder.
+10. In build.properties
+- Add the jar from the lib folder to the `bin/includes`.
+11. Import the repository into your developer Eclipse.
+12. Open and update the MANIFEST.MF in Eclipse.
+- Go to Runtime tab
+- Click on Add in Classpath
+- Add dependency jars from lib folder.
+- Click on Add in Exported Packages.
+- Select all packages and add them.
+13. Open and update `category.xml` in `org.lflang.epoch.external.dependencies.reporitory`
+- Add a new bundle for the dependencies `artifactId`.
+14. Run `maven package` again.
+- This should not fail.
+15. Adjust top-level README
 
 This involves the [epoch-external-dependencies](https://github.com/lf-lang/epoch-external-dependencies) repository.
 
