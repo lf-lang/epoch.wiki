@@ -43,8 +43,6 @@ The most common plugins are available at the Eclipse update side or the [Orbit d
 
 ### 3. Creating a Wrapper Plugin for Non-Plugin Dependencies
 
-NOT YET DOCUMENTED (coming soon)
-
 1. Clone the [epoch-external-dependencies](https://github.com/lf-lang/epoch-external-dependencies) repository.
 2. If you do not want to add a new dependency but update the version of an existing dependency, jump to step 6.
 3. Copy an existing dependency folder (e.g. org.lflang.epoch.mirror.kotlin)
