@@ -78,6 +78,7 @@ The most common plugins are available at the Eclipse update side or the [Orbit d
 15. Adjust top-level README
 16. Create a PR and push and commit changes.
 - After merge to master, the automatic build will update the update site.
+17. Now you can continue with Case 2 above and find your new dependency by exploring `https://lf-lang.github.io/epoch-external-dependencies`.
 
 ## Common Pitfalls
 
