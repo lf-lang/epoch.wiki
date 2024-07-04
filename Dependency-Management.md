@@ -45,6 +45,13 @@ The most common plugins are available at the Eclipse update side or the [Orbit d
 
 NOT YET DOCUMENTED (coming soon)
 
+1. Clone the [epoch-external-dependencies](https://github.com/lf-lang/epoch-external-dependencies) repository.
+2. Import the repository into your developer Eclipse.
+3. If you do not want to add a new dependency but update the version of an existing dependency, jump to step X.
+4. Copy an existing dependency folder (e.g. org.lflang.epoch.mirror.kotlin)
+5. Replace the license file (e.g. kotlin.license.txt) with the one of the new dependency.
+
+
 This involves the [epoch-external-dependencies](https://github.com/lf-lang/epoch-external-dependencies) repository.
 
 
