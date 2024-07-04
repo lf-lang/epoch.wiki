@@ -77,6 +77,7 @@ The most common plugins are available at the Eclipse update side or the [Orbit d
 - This should not fail.
 15. Adjust top-level README
 16. Create a PR and push and commit changes.
+- After merge to master, the automatic build will update the update site.
 
 ## Common Pitfalls
 
