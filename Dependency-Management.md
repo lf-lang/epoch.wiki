@@ -65,6 +65,7 @@ The most common plugins are available at the Eclipse update side or the [Orbit d
 - Add the jar from the lib folder to the `bin/includes`.
 11. Import the repository into your developer Eclipse.
 12. Open and update the MANIFEST.MF in Eclipse.
+![manifest-packages](https://github.com/lf-lang/epoch/assets/25612037/1d66677f-1168-40da-afc4-a801d84625e2)
 - Go to Runtime tab
 - Click on Add in Classpath
 - Add dependency jars from lib folder.
